@@ -7,4 +7,4 @@ For use in web and Node based projects:
 * Web storage as first class citizen - We need to support BOTH file system storage and web storage
 
 **SQLite**
-This has proven to be difficult to use in Webpack/Electron based projects due to the requirement of building native dependencies, using web assembly will unlock the benefits of using Rust, whilst sidestepping the need to perform a native build.
+This has proven to be difficult to use in Webpack/Electron based projects due to the requirement of building native dependencies.
